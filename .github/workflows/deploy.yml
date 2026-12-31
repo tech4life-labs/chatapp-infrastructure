@@ -1,0 +1,22 @@
+name: Deploy
+
+on:
+  push:
+    branches: [ main ]
+
+concurrency:
+  group: deploy
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    uses: tech4life-labs/github-workflows/.github/workflows/terraform-deploy.yml@41635345f18a0eadf12232d82f8a02337767800a029b07aca94d489e101d1845 # v1.0.4
+    with:
+      environment: prod
+    secrets:
+      AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+      AZURE_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
