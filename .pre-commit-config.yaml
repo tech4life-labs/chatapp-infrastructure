@@ -13,11 +13,7 @@ repos:
       - id: terraform_docs
         args:
           - --hook-config=--path-to-file=README.md
-  #repos:
-  #  - repo: https://github.com/bridgecrewio/checkov.git
-  #    rev: 3def99d2922cfd020760ef446dd5c346b03944a9
-  #    hooks:
-  #      - id: checkov
+
   - repo: https://github.com/compilerla/conventional-pre-commit
     rev: 33b50eb042bee26eac0ee96ad84aa9c1b4dccdd8 # v4.5.0
     hooks:
