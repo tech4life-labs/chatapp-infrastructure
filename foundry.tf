@@ -6,6 +6,14 @@ module "foundry" {
   resource_group = data.azurerm_resource_group.chatapp_infra
   location       = data.azurerm_resource_group.chatapp_infra.location
 
+  project_access = {
+    developers = {
+      principal_id   = "b98ace0a-7fac-4112-9c95-e75356ad2cf0"
+      principal_type = "Group"
+      role           = "Foundry User"
+    }
+  }
+
   deployments = {
     "gpt-6-luna" = {
       model = {

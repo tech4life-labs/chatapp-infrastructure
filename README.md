@@ -1,3 +1,5 @@
+[![Deploy](https://github.com/tech4life-labs/chatapp-infrastructure/actions/workflows/deploy.yml/badge.svg)](https://github.com/tech4life-labs/chatapp-infrastructure/actions/workflows/deploy.yml)
+
 # chatapp-infrastructure
 
 Azure resources for the chat app. Currently a Microsoft Foundry account and project with one model.
