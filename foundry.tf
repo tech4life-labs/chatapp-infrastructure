@@ -8,7 +8,7 @@ module "foundry" {
 
   project_access = {
     developers = {
-      principal_id   = "b98ace0a-7fac-4112-9c95-e75356ad2cf0"
+      principal_id   = data.azurerm_resource_group.chatapp_infra.tags["group_developers"]
       principal_type = "Group"
       role           = "Foundry User"
     }
